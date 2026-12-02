@@ -67,7 +67,7 @@ P['03-como']=page('''<div class="wrap"><div class="label"><span class="dot"></sp
 </div>
 <div style="position:absolute;left:80px;top:1060px"><div class="cta">Conte seu projeto</div></div>
 <div class="swipe" style="position:absolute;right:80px;top:1094px">LINK NA BIO</div>''',True)
-AV='<!doctype html><html><body style="margin:0;width:1080px;height:1080px;background:#07070B radial-gradient(520px 420px at 50% 42%,rgba(254,0,0,.28),transparent 70%);display:flex;align-items:center;justify-content:center"><img src="wordmark-dark.svg" style="width:700px"></body></html>'
+AV='<!doctype html><html><body style="margin:0;width:1080px;height:1080px;background:#07070B radial-gradient(520px 420px at 50% 42%,rgba(254,0,0,.28),transparent 70%);display:flex;align-items:center;justify-content:center"><img src="wordmark-dark.svg" style="width:820px"></body></html>'
 QA='''()=>{const o=[];document.querySelectorAll('.l,.label,.n,.t,.p,.x,.cta,.swipe,.page,.wm,.arrow').forEach(e=>{const r=e.getBoundingClientRect();if(r.left<79.5||r.right>1000.5)o.push(['MARGIN',e.textContent.trim().slice(0,25),Math.round(r.left),Math.round(r.right)])});
 document.querySelectorAll('.card').forEach(c=>{const cr=c.getBoundingClientRect();c.querySelectorAll('.n,.t,.p,.x,.arrow,.tl,.hash').forEach(e=>{const r=e.getBoundingClientRect();if(r.left<cr.left+47.5||r.right>cr.right-47.5)o.push(['CARD',e.textContent.trim()])});
 const w=document.querySelector('.wrap').getBoundingClientRect(); if(cr.top<w.bottom+40)o.push(['OVERLAP',Math.round(w.bottom),Math.round(cr.top)]);
